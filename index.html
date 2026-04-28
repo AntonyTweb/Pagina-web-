@@ -1,0 +1,284 @@
+</html><!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shoop Jadc Style</title>
+    <link rel="stylesheet" href="Style.css">
+
+</head>
+<body>
+
+<header>
+    <h1>Jadc Style</h1>
+    <nav id:menuNav>
+        <a href="#">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#carrito"> 🛒 (<span id="contador">0</span>)</a>
+    </nav>
+
+    <button id="toggleDark">🌙 Modo</button>
+    <button id="menuToggle">☰</button>
+</header>
+
+<section class="hero-mini">
+
+  <div class="hero-mini-texto">
+    <h2>Street Collection</h2>
+    <p>Tu estilo, tu flow.</p>
+  </div>
+
+<div class="filtro">
+  <input type="text" id="buscador" placeholder="Buscar ropa..." onkeyup="filtrarProductos()">
+</div>
+
+</section>
+
+<div class="filtros">
+  <button onclick="filtrarCategoria('todos')">Todos</button>
+  <button onclick="filtrarCategoria('camisetas')">Camisetas</button>
+  <button onclick="filtrarCategoria('chaquetas')">Chaquetas</button>
+  <button onclick="filtrarCategoria('jeans')">Jeans</button>
+  <button onclick="filtrarCategoria('gorros')">Gorros</button>
+  <button onclick="filtrarCategoria('gorras')">Gorras</button>
+  <button onclick="filtrarCategoria('zapatos')">Zapatos</button>
+  <button onclick="filtrarCategoria('gafas')">Gafas</button>
+</div>
+
+
+<section id="productos">
+
+  <div class="contenedor" >
+<div class="card"  data-categoria="camisetas">
+  <img src="https://images-na.ssl-images-amazon.com/images/I/71RUCrde4gL._AC_UL600_SR600,600_.jpg"  >
+  <h3>Camiseta Hellstar</h3>
+  <p>$135.000</p>
+
+    <button onclick="agregarProducto('Camiseta Hellstar', 135000, 'https://images-na.ssl-images-amazon.com/images/I/71RUCrde4gL._AC_UL600_SR600,600_.jpg')">Agregar</button>
+    <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+
+</div>
+
+    <div class="card" data-categoria="chaquetas">
+        <img src="https://down-co.img.susercontent.com/file/04934e68968204e5c34d2b7ff9ebcc51" > 
+        <h3>Chaqueta Bape</h3>
+        <p>$150.000</p>
+        <button onclick="agregarProducto('Chaqueta Bape', 150000, 'https://down-co.img.susercontent.com/file/04934e68968204e5c34d2b7ff9ebcc51')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+
+    <div class="card" data-categoria="jeans">
+        <img src="https://img4.dhresource.com/webp/m/0x0/f3/albu/km/l/28/cf84e4f9-94dd-4499-bf2d-7baf7f751eae.jpg" > 
+        <h3>Jean Badfriend</h3>
+        <p>$100.000</p>
+        <button onclick="agregarProducto('Jean Badfriend', 100000, 'https://img4.dhresource.com/webp/m/0x0/f3/albu/km/l/28/cf84e4f9-94dd-4499-bf2d-7baf7f751eae.jpg')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+    <div class="card" data-categoria="gorros">
+        <img src="https://system.costaldeanzuelos.com/assets/img/multimedia/17994016/gorro-manual-gruty-visions-cafe-negro-1.webp" > 
+        <h3>Gorro Visions</h3>
+        <p>$50.000</p>
+        <button onclick="agregarProducto('Gorro Visions', 50000, 'https://system.costaldeanzuelos.com/assets/img/multimedia/17994016/gorro-manual-gruty-visions-cafe-negro-1.webp')">Agregar</button>
+       <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+    <div class="card" data-categoria="gorras">
+        <img src="https://cdnx.jumpseller.com/tienda-amarilla/image/65971987/resize/450/450?1753910194" > 
+        <h3>Gorra 59Fifty</h3>
+        <p>$180.000</p>
+        <button onclick="agregarProducto('Gorra 59Fifty', 180000, 'https://cdnx.jumpseller.com/tienda-amarilla/image/65971987/resize/450/450?1753910194')">Agregar</button>
+       <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+    <div class="card" data-categoria="jeans">
+        <img src="https://img4.dhresource.com/webp/m/0x0/f3/albu/jc/t/04/c576811b-0123-4f59-b113-c7f7e2b5a77c.jpg" > 
+        <h3>Jean Y2K</h3>
+        <p>$130.000</p>
+        <button onclick="agregarProducto('Jean Y2K', 130000, 'https://img4.dhresource.com/webp/m/0x0/f3/albu/jc/t/04/c576811b-0123-4f59-b113-c7f7e2b5a77c.jpg' )">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+    <div class="card" data-categoria="gorras">
+        <img src="https://neweraco.vtexassets.com/arquivos/ids/232387/60691178_3.jpg?v=638919037053800000"> 
+        <h3>Gorra New era negra</h3>
+        <p>$200.000</p>
+        <button onclick="agregarProducto('Gorra New era negra', 200000, 'https://neweraco.vtexassets.com/arquivos/ids/232387/60691178_3.jpg?v=638919037053800000')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div> 
+    <div class="card" data-categoria="zapatos">
+        <img src="https://int.bape.com/cdn/shop/files/0ZXSHM308911PRDX-pdp-1.jpg?v=1764338528&width=700" > 
+        <h3>Zapatos Bape</h3>
+        <p>$140.000</p>
+        <button onclick="agregarProducto('Zapatos Bape', 140000, 'https://int.bape.com/cdn/shop/files/0ZXSHM308911PRDX-pdp-1.jpg?v=1764338528&width=700')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+    <div class="card" data-categoria="gafas">
+        <img src="https://dcdn-us.mitiendanube.com/stores/002/361/558/products/diseno-sin-titulo-2025-11-16t215344-288-d70772248cc2ee84a217633487747883-480-0.webp"> 
+        <h3>Gafas Cartier</h3>
+        <p>$40.000</p>
+        <button onclick="agregarProducto('Gafas Cartier', 40000, 'https://dcdn-us.mitiendanube.com/stores/002/361/558/products/diseno-sin-titulo-2025-11-16t215344-288-d70772248cc2ee84a217633487747883-480-0.webp')">Agregar</button>
+       <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+    <div class="card" data-categoria="camisetas">
+        <img src="https://restockar.com/cdn/shop/files/Godspeed-Mankind-vs-AI-3-Tee-Black-Red-front.jpg?v=1745905834"> 
+        <h3>Camiseta Goodspeed</h3>
+        <p>$135.000</p>
+        <button onclick="agregarProducto('Camiseta Goodspeed', 135000, 'https://restockar.com/cdn/shop/files/Godspeed-Mankind-vs-AI-3-Tee-Black-Red-front.jpg?v=1745905834')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+    <div class="card" data-categoria="gorros">
+        <img src="https://media.takealot.com/covers_images/141ed5e959684501b5217e95162b2ed5/s-zoom.file"> 
+        <h3>Gorro Negro</h3>
+        <p>$60.000</p>
+        <button onclick="agregarProducto('Gorro Negro', 60000, 'https://media.takealot.com/covers_images/141ed5e959684501b5217e95162b2ed5/s-zoom.file')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+    <div class="card" data-categoria="chaquetas">
+        <img src="https://cdn-images.farfetch-contents.com/29/90/35/62/29903562_59011411_600.jpg"> 
+        <h3>Chaqueta Denim Tears</h3>
+        <p>$90.000</p>
+        <button onclick="agregarProducto('Chaqueta Denim Tears', 90000, 'https://cdn-images.farfetch-contents.com/29/90/35/62/29903562_59011411_600.jpg')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">🤍 Favorito</button>
+    </div>
+    <div class="card" data-categoria="zapatos">
+        <img src="https://int.bape.com/cdn/shop/files/0ZXSHW291310NPPX-pdp-1.jpg?v=1735550005&width=800"> 
+        <h3>Zapatos Poar</h3>
+        <p>$120.000</p>
+        <button onclick="agregarProducto('Zapatos Poar', 120000, 'https://int.bape.com/cdn/shop/files/0ZXSHW291310NPPX-pdp-1.jpg?v=1735550005&width=800')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+
+    
+    <div class="card" data-categoria="gafas"> 
+        <img src="https://http2.mlstatic.com/D_Q_NP_2X_634793-CBT76179754423_052024-P.webp"> 
+        <h3>Gafas oscuras</h3>
+        <p>$30.000</p>
+        <button onclick="agregarProducto('Gafas oscuras', 30000, 'https://http2.mlstatic.com/D_Q_NP_2X_634793-CBT76179754423_052024-P.webp')">Agregar</button>
+        <button class="btn-fav" onclick="toggleFavorito(this)">
+  🤍 Favorito
+</button>
+    </div>
+
+
+    </div>
+
+</section>
+
+<div id="modalCarrito" class="modal-carrito">
+
+  <div class="modal-contenido">
+
+    <h2>Tu carrito 🛒</h2>
+
+    <div id="listaCarritoModal"></div>
+
+    <h3>Total: $<span id="totalModal">0</span></h3>
+
+    <button class="btn-pagar" onclick="abrirCheckout()">Pagar ahora</button>
+
+    <button class="btn-cerrar" onclick="cerrarCarrito()">Cerrar</button>
+
+  </div>
+
+</div>
+
+<div id="alertaPago" class="alerta-pago">
+  <div class="alerta-contenido">
+    <h2>✅ Pago realizado</h2>
+    <p>Tu compra se ha procesado correctamente.</p>
+    <button onclick="cerrarAlerta()">Aceptar</button>
+  </div>
+</div>
+
+<div id="alertaVacio" class="alerta-vacio">
+  <div class="alerta-vacio-contenido">
+    <h2>⚠️ Carrito vacío</h2>
+    <p>No puedes realizar el pago sin productos.</p>
+    <button onclick="cerrarAlertaVacio()">Entendido</button>
+  </div>
+</div>
+
+<canvas id="confettiCanvas"></canvas>
+
+<div id="checkoutModal" class="checkout-modal">
+
+  <div class="checkout-box">
+
+    <h2>💳 Finalizar compra</h2>
+
+    <div id="resumenCompra"></div>
+
+    <h3>Total: $<span id="checkoutTotal">0</span></h3>
+
+    <h4>Método de pago</h4>
+
+    <button onclick="confirmarPago('tarjeta')" class="btn-pay">💳 Tarjeta</button>
+    <button onclick="confirmarPago('efectivo')" class="btn-pay">💵 Efectivo</button>
+
+    <button onclick="cerrarCheckout()" class="btn-cancel">Cancelar</button>
+
+  </div>
+
+</div>
+
+
+<footer class="footer">
+  <div class="footer-contenedor">
+
+    <div class="footer-col">
+      <h2>Jadc Style</h2>
+      <p>Estilo urbano que define tu esencia. Viste con actitud.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Enlaces</h4>
+      <a href="#">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#carrito">Carrito</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <p>Email: contacto@jadcstyle.com</p>
+      <p>WhatsApp: +57 300 000 0000</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Síguenos</h4>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">TikTok</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Jadc Style | Todos los derechos reservados</p>
+  </div>
+</footer>
+
+
+<script src="js/app.js"></script>
+</body>
+</html> 
